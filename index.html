@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lantern Town · Hang a lantern for every thing you finish</title>
+<meta name="description" content="A tiny pixel town for your done list. Tell a villager what you finished and they hang a lantern for it. The town lights up as your day goes.">
+<meta name="theme-color" content="#0b0f24">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<main class="game">
+  <header class="hud">
+    <h1>LANTERN TOWN</h1>
+    <p class="meter"><span id="lit">0</span>/<span id="cap">16</span> lit <span class="bar" aria-hidden="true"><i id="glow"></i></span></p>
+  </header>
+  <div class="world">
+    <canvas id="town" width="320" height="180" role="img" aria-label="A pixel town at night"></canvas>
+    <p class="hint" id="hint" aria-hidden="true">click a villager or a lantern</p>
+  </div>
+  <nav class="around" aria-label="Around town">
+    <span class="around-h">Talk to:</span>
+    <div id="folk" class="folk"></div>
+    <button id="read" class="btn">Read a lantern</button>
+    <button id="newday" class="btn ghost">New night</button>
+  </nav>
+  <section class="box" aria-live="polite">
+    <p class="who" id="who">Lamplighter Odo</p>
+    <p class="say" id="say"></p>
+    <form id="done-form" class="done-form">
+      <label for="done-in">▸ What did you finish?</label>
+      <div class="row"><input id="done-in" maxlength="48" autocomplete="off" placeholder="fixed the wobbly chair"><button class="btn gold" type="submit">Hang it</button></div>
+    </form>
+  </section>
+</main>
+<footer class="foot">Lantern Town · portfolio demo · invented villagers, sample lanterns · saved only in this browser</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
